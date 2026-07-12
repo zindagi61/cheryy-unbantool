@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHERRY WHATSAPP UNBAN TOOL</title>
+    <style>
+        /* Modern & Premium Cherry Dark Theme */
+        :root {
+            --bg-color: #0d0d11;
+            --card-bg: #161622;
+            --cherry-primary: #ff2a5f;
+            --cherry-hover: #e01f4f;
+            --text-main: #ffffff;
+            --text-muted: #a0a0b0;
+            --border-color: #2a2a3a;
+            --sky-blue: #00e5ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Top Sliding Marquee */
+        .top-marquee {
+            width: 100%;
+            max-width: 650px;
+            background: rgba(0, 229, 255, 0.1);
+            border: 1px solid var(--sky-blue);
+            color: var(--sky-blue);
+            padding: 8px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 8px rgba(0, 229, 255, 0.6);
+        }
+
+        .container {
+            background-color: var(--card-bg);
+            width: 100%;
+            max-width: 650px;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(255, 42, 95, 0.1);
+            border: 1px solid var(--border-color);
+            position: relative;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        /* Glowing Flag Container */
+        .flag-container {
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .pak-flag {
+            width: 80px;
+            height: 53px;
+            border-radius: 4px;
+            box-shadow: 0 0 20px rgba(0, 255, 128, 0.8), 0 0 40px rgba(255, 255, 255, 0.5);
+            animation: pulse-glow 2s infinite alternate;
+        }
+
+        @keyframes pulse-glow {
+            0% {
+                box-shadow: 0 0 15px rgba(0, 255, 128, 0.6);
+            }
+            100% {
+                box-shadow: 0 0 30px rgba(0, 255, 128, 0.9), 0 0 15px rgba(255, 255, 255, 0.6);
+            }
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--text-main);
+            text-transform: uppercase;
+        }
+
+        .header h1 span {
+            color: var(--cherry-primary);
+            text-shadow: 0 0 15px rgba(255, 42, 95, 0.4);
+        }
+
+        .header p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--text-muted);
+        }
+
+        input[type="tel"] {
+            width: 100%;
+            padding: 14px;
+            background-color: #1f1f2e;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: #fff;
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        input[type="tel"]:focus {
+            border-color: var(--cherry-primary);
+            box-shadow: 0 0 8px rgba(255, 42, 95, 0.2);
+        }
+
+        .grid-appeals {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .appeal-card {
+            background-color: #1f1f2e;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 15px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        .appeal-card:hover {
+            border-color: rgba(255, 42, 95, 0.5);
+            background-color: #232336;
+        }
+
+        .appeal-card.selected {
+            border-color: var(--cherry-primary);
+            background-color: rgba(255, 42, 95, 0.05);
+        }
+
+        .appeal-card input[type="radio"] {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            accent-color: var(--cherry-primary);
+        }
+
+        .appeal-title {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--cherry-primary);
+            margin-bottom: 5px;
+        }
+
+        .appeal-text {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .preview-box {
+            background-color: #0b0b11;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-left: 4px solid var(--cherry-primary);
+        }
+
+        .preview-box h4 {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .preview-box p {
+            font-size: 0.9rem;
+            line-height: 1.5;
+            white-space: pre-line;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 16px;
+            background-color: var(--cherry-primary);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.1s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-submit:hover {
+            background-color: var(--cherry-hover);
+            box-shadow: 0 5px 15px rgba(255, 42, 95, 0.3);
+        }
+
+        .btn-submit:active {
+            transform: scale(0.98);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Background Audio Element -->
+<audio id="bg-music" loop>
+    <source src="https://archive.org/details/y-2mate.com-sidhu-moose-wala-juke-box-same-beef-tochan-dhakka-bambiha-bole-old-skool-dollar-legend/y2mate.com+-+THE+LAST+RIDE++Offical+Video+++Sidhu+Moose+Wala++Wazir+Patar.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Sliding Top Banner -->
+<div class="top-marquee">
+    <marquee behavior="scroll" direction="left" scrollamount="6">
+        CHERRY THE HACKER || TIKTOK ID: CHERRY_77055 || CHERRY THE HACKER || TIKTOK ID: CHERRY_77055
+    </marquee>
+</div>
+
+<div class="container">
+    <div class="header">
+        <!-- Glowing Pakistani Flag Embedded via SVG -->
+        <div class="flag-container">
+            <svg class="pak-flag" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2">
+                <rect width="3" height="2" fill="#00401A"/>
+                <rect width="0.75" height="2" fill="#FFF"/>
+                <circle cx="1.875" cy="1" r="0.6" fill="#FFF"/>
+                <circle cx="2.025" cy="0.85" r="0.6" fill="#00401A"/>
+                <polygon points="1.875,0.65 1.91,0.76 2.02,0.76 1.93,0.83 1.96,0.94 1.875,0.87 1.79,0.94 1.82,0.83 1.73,0.76 1.84,0.76" fill="#FFF"/>
+            </svg>
+        </div>
+        
+        <h1>CHERRY <span>WHATSAPP UNBAN</span></h1>
+        <p>Send permanent unban requests to all official support emails instantly</p>
+    </div>
+
+    <!-- Number Input -->
+    <div class="form-group">
+        <label for="phone">Enter Banned WhatsApp Number (With Country Code):</label>
+        <input type="tel" id="phone" placeholder="+92 300 1234567 or +91 98765 43210" oninput="updatePreview()">
+    </div>
+
+    <label>Select Permanent Unban Appeal Method:</label>
+    <div class="grid-appeals">
+        <!-- Appeal 1 -->
+        <div class="appeal-card selected" onclick="selectAppeal(1)">
+            <input type="radio" name="appeal" id="app1" checked>
+            <div class="appeal-title">Method 1: Standard Account Recovery</div>
+            <div class="appeal-text" id="t1">Dear Support, My WhatsApp account has been banned by mistake. I have not violated any terms of service. Please review and unban my number immediately as it is my primary business number. Thanks.</div>
+        </div>
+
+        <!-- Appeal 2 -->
+        <div class="appeal-card" onclick="selectAppeal(2)">
+            <input type="radio" name="appeal" id="app2">
+            <div class="appeal-title">Method 2: Security & Hack Misunderstanding</div>
+            <div class="appeal-text" id="t2">Respected Team, Someone got unauthorized access to my device recently, which might have caused unusual activity. I have secured my phone now. Please unban my account as I am the real owner and law-abiding user.</div>
+        </div>
+
+        <!-- Appeal 3 -->
+        <div class="appeal-card" onclick="selectAppeal(3)">
+            <input type="radio" name="appeal" id="app3">
+            <div class="appeal-title">Method 3: Technical Glitch / False Positive</div>
+            <div class="appeal-text" id="t3">Hello, It seems my number was flagged by an automated system glitch. I assure you that I only use the official WhatsApp application and follow all guidelines. Kindly re-verify and restore my permanent access.</div>
+        </div>
+
+        <!-- Appeal 4 -->
+        <div class="appeal-card" onclick="selectAppeal(4)">
+            <input type="radio" name="appeal" id="app4">
+            <div class="appeal-title">Method 4: Urgent Personal/Emergency Appeal</div>
+            <div class="appeal-text" id="t4">Dear WhatsApp Executive, My number has been banned unexpectedly. I use this account to stay connected with my family and medical emergencies. I request you to please lift the ban permanently as soon as possible.</div>
+        </div>
+    </div>
+
+    <!-- Live Preview Box -->
+    <div class="preview-box">
+        <h4>Live Appeal Preview:</h4>
+        <p id="live-preview">Please enter your number first...</p>
+    </div>
+
+    <!-- Submit Button -->
+    <button class="btn-submit" onclick="sendUnbanRequest()">Send Unban Request</button>
+
+    <div class="footer">
+        Cherry WhatsApp Unban Tool &copy; 2026 | Designed for Swift Recovery
+    </div>
+</div>
+
+<script>
+    // List of official WhatsApp support emails
+    const whatsappEmails = [
+        "support@support.whatsapp.com",
+        "android_web@support.whatsapp.com",
+        "iphone_web@support.whatsapp.com",
+        "smb_web@support.whatsapp.com",
+        "gcomm_web@support.whatsapp.com"
+    ];
+
+    let selectedMethod = 1;
+
+    function selectAppeal(methodNum) {
+        selectedMethod = methodNum;
+        
+        // Update Radio Buttons & UI Card Selection
+        document.querySelectorAll('.appeal-card').forEach((card, index) => {
+            if (index === (methodNum - 1)) {
+                card.classList.add('selected');
+                card.querySelector('input[type="radio"]').checked = true;
+            } else {
+                card.classList.remove('selected');
+            }
+        });
+
+        updatePreview();
+    }
+
+    function generateFullText() {
+        const phoneNum = document.getElementById('phone').value.trim() || "[YOUR NUMBER]";
+        const baseText = document.getElementById(`t${selectedMethod}`).innerText;
+        
+        // Appending the phone number cleanly at the bottom for official review
+        return `${baseText}\n\nMy Banned Number: ${phoneNum}`;
+    }
+
+    function updatePreview() {
+        const previewElement = document.getElementById('live-preview');
+        previewElement.innerText = generateFullText();
+    }
+
+    function sendUnbanRequest() {
+        const phoneInput = document.getElementById('phone').value.trim();
+        
+        if (!phoneInput) {
+            alert("Please enter your banned WhatsApp number first!");
+            return;
+        }
+
+        const subject = encodeURIComponent("Emergency: My WhatsApp account has been deactivated by mistake");
+        const body = encodeURIComponent(generateFullText());
+        
+        // Target the main support email, put others in BCC so everyone gets it at once!
+        const primaryEmail = whatsappEmails[0];
+        const bccEmails = whatsappEmails.slice(1).join(',');
+
+        // Constructing the ultimate Mailto link
+        const mailtoLink = `mailto:${primaryEmail}?bcc=${bccEmails}&subject=${subject}&body=${body}`;
+        
+        // Open default Mail Application
+        window.location.href = mailtoLink;
+    }
+
+    // Auto Play Audio on user interaction (due to browser policy)
+    window.addEventListener('click', () => {
+        const audio = document.getElementById('bg-music');
+        if (audio.paused) {
+            audio.volume = 0.5; // Set volume to 50%
+            audio.play().catch(err => console.log("Audio play blocked: ", err));
+        }
+    });
+
+    // Initialize Preview on page load
+    window.onload = updatePreview;
+</script>
+
+</body>
+</html>
